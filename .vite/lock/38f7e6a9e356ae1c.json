@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "D:/css",
+  "configFile": null,
+  "mode": "development",
+  "pid": 14372,
+  "startTime": "win32:639319838460066204",
+  "urls": {
+    "local": [
+      "http://127.0.0.1:5173/"
+    ],
+    "network": []
+  }
+}
